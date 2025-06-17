@@ -15,6 +15,13 @@ services:
       - "3000:3000"
     environment:
       DB_SERVICE_HOST: "http://service-db:3000"
+      OTEL_TRACES_EXPORTER: "otlp"
+      OTEL_EXPORTER_OTLP_ENDPOINT: "http://jaeger:4317"
+      OTEL_EXPORTER_OTLP_PROTOCOL: "grpc"
+      OTEL_SERVICE_NAME: "service-js"
+      OTEL_NODE_RESOURCE_DETECTORS: "all"
+      OTEL_LOG_LEVEL: "debug"
+      NODE_OPTIONS: "--require @opentelemetry/auto-instrumentations-node/register"
     networks:
       - jaeger-example
 
@@ -27,6 +34,13 @@ services:
       - "3001:3000"
     environment:
       DB_HOST: db
+      OTEL_TRACES_EXPORTER: "otlp"
+      OTEL_EXPORTER_OTLP_ENDPOINT: "http://jaeger:4317"
+      OTEL_EXPORTER_OTLP_PROTOCOL: "grpc"
+      OTEL_SERVICE_NAME: "service-db"
+      OTEL_NODE_RESOURCE_DETECTORS: "all"
+      OTEL_LOG_LEVEL: "debug"
+      NODE_OPTIONS: "--require @opentelemetry/auto-instrumentations-node/register"
     networks:
       - jaeger-example
 
