@@ -1,0 +1,112 @@
+# ========================================
+# FREELANCE COCKPIT - Git Ignore
+# ========================================
+
+# ------------------------------
+# Variables d'environnement
+# ------------------------------
+.env
+.env.local
+.env.*.local
+
+# ------------------------------
+# n8n
+# ------------------------------
+.n8n/
+*.n8n.lock
+
+# Fichiers temporaires n8n
+*.tmp
+*.log
+
+# ------------------------------
+# Docker
+# ------------------------------
+docker-compose.override.yml
+
+# ------------------------------
+# Backups
+# ------------------------------
+backups/
+*.sql
+*.dump
+*.backup
+
+# ------------------------------
+# Credentials & Secrets
+# ------------------------------
+credentials.json
+secrets/
+*.key
+*.pem
+*.p12
+
+# OAuth tokens
+token.json
+.credentials/
+
+# ------------------------------
+# IDE & Editors
+# ------------------------------
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ------------------------------
+# OS
+# ------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.directory
+
+# ------------------------------
+# Logs
+# ------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ------------------------------
+# Temporary files
+# ------------------------------
+tmp/
+temp/
+*.tmp
+
+# ------------------------------
+# Node modules (si utilisé localement)
+# ------------------------------
+node_modules/
+package-lock.json
+yarn.lock
+
+# ------------------------------
+# Documentation temporaire
+# ------------------------------
+docs/draft/
+docs/*.draft.md
